@@ -38,7 +38,7 @@ LAB11/
 │   └── aes_cbc_gui.py            # Bài 2.6.02 — AES-256-CBC bằng Python (Tkinter)
 ├── sql/
 │   ├── 01_Tao_CSDL.sql           # Tạo DB LAB2_MaHoaHienDai + bảng app_users, crypto_history
-│   ├── 02_Tao_Tai_Khoan_SQL.sql  # Tạo login lab2_user (mật khẩu lab LabUser@2026)
+│   ├── 02_Tao_Tai_Khoan_SQL.sql  # Tạo login lab2_user (mật khẩu lab <mat-khau-lab>)
 │   └── 03_Kiem_Tra_Du_Lieu.sql   # Kiểm tra app_users + crypto_history
 ├── Evidence/                     # Ảnh chụp màn hình kết quả thật + log kiểm thử
 └── BaoCao_LAB11.docx             # Báo cáo Word (bản copy của file trong your_files/lab11)
@@ -55,7 +55,7 @@ LAB11/
 | `maven.compiler.release` trong pom | pom gốc giữ y hệt PDF, chỉ thêm `<build>` ghim `maven-compiler-plugin 3.11.0` (plugin mặc định của Maven 3.8.7 là 3.1, không hiểu `release` và mặc định source/target 1.5 mà JDK 17 đã bỏ — giống cách LAB12 đã làm) |
 | BouncyCastle `bcprov-jdk18on 1.78.1` | Maven qua proxy không tải được artifact này (connection reset) nên đã tải trực tiếp bằng `curl` từ Maven Central vào local repo `~/.m2` rồi build offline (`mvn -o`) |
 
-Tài khoản SQL Server của bài (theo PDF): login `lab2_user`, mật khẩu `LabUser@2026`.
+Tài khoản SQL Server của bài (theo PDF): login `lab2_user`, mật khẩu `<mat-khau-lab>`.
 Tài khoản ứng dụng đăng ký trong bài 2.3: `sinhvien01` / `SinhVien@2026`
 (mật khẩu do sinh viên tự đặt, ≥ 8 ký tự).
 
