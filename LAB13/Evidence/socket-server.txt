@@ -1,0 +1,12 @@
+nohup: ignoring input
+SERVER: dang nghe cong TCP 12345 ...
+Client ket noi tu /127.0.0.1:51048 | khoa AES (van tay) = 51650907C7CDDDA8
+ Ciphertext nhan duoc: jzUi+8rbQAq07S1G8YcERsujt2L5Vm1Ty03g7tpVRCoCdFXNM2nBdQ==
+ Plaintext giai ma    : Hello Server
+ Ciphertext nhan duoc: KiZqBvhkgpb5DDTAz+8BGWPQvnb6h6f1P2LuWhFDIgPo6QvuDFnVVXBV
+ Plaintext giai ma    : Xin chao Lab 4
+Client da ngat ket noi. Cho client moi...
+Client ket noi tu /127.0.0.1:44362 | khoa AES (van tay) = E7CA565A90419D3D
+ Ciphertext nhan duoc: s8RhvJ62QqP4xk+I21OyIwhkkK+Jh2OnDJscIUUl1S7QvaIhWaMiLs2edYqW
+ Plaintext giai ma    : Ket noi lai lan 2
+Client da ngat ket noi. Cho client moi...
