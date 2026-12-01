@@ -77,7 +77,7 @@ java -cp "$CP" week_02.frm_Menu
 Kiểm thử headless (không cần giao diện):
 
 ```bash
-LAB2_PASSWORD='LabUser@2026' LAB2_APP_PASSWORD='SinhVien@2026' \
+LAB2_PASSWORD='<mat-khau-lab2_user>' LAB2_APP_PASSWORD='SinhVien@2026' \
   java -Dlab11.evidence=../Evidence/verify-results.txt -cp "$CP" week_02.VerifyLab
 ```
 

@@ -1,10 +1,10 @@
 -- Chi dung cho SQL Server Express tren may thuc hanh.
--- Mật khẩu lab: LabUser@2026 - chỉ dùng trên máy cá nhân; nếu đổi thì gõ đúng mật khẩu mới trên
+-- Mật khẩu lab theo hướng dẫn PDF (không ghi mật khẩu thật vào file này).
 -- form kết nối.
 USE master;
 GO
 IF SUSER_ID(N'lab2_user') IS NULL
-    CREATE LOGIN lab2_user WITH PASSWORD = 'LabUser@2026', CHECK_POLICY = ON;
+    CREATE LOGIN lab2_user WITH PASSWORD = '<mat-khau-lab>', CHECK_POLICY = ON;
 GO
 USE LAB2_MaHoaHienDai;
 GO

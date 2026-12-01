@@ -6,7 +6,7 @@ USE master;
 GO
 IF SUSER_ID(N'lab3_user') IS NULL
 BEGIN
-    CREATE LOGIN lab3_user WITH PASSWORD = 'LabUser@2026', CHECK_POLICY = ON;
+    CREATE LOGIN lab3_user WITH PASSWORD = '<mat-khau-lab>', CHECK_POLICY = ON;
 END;
 GO
 USE LAB3_MaHoaKhoaCongKhai;
