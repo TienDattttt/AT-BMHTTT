@@ -1,5 +1,8 @@
 # LAB13 — Trao đổi khóa Diffie-Hellman và TCP Socket (Alice – Bob – DESCS – Socket CLI – Socket Swing – SQL Server)
 
+https://youtu.be/iBELLrA_P1Q
+https://youtu.be/Msu6SdDXWMQ
+
 > Nội dung theo file hướng dẫn `LAB4_HuongDan.pdf` (tên file là LAB4 nhưng đây là bài LAB13).
 > Project Maven `LAB4_DHSocket`, package `week_04`, Java 17.
 
