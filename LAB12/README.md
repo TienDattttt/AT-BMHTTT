@@ -1,5 +1,7 @@
 # LAB12 — Mã hóa khóa công khai (RSA – ECC – Hệ mã lai RSA + AES – Chữ ký số ECDSA – SQL Server)
 
+https://youtu.be/ocQmyhsnR8Q
+
 > Nội dung theo file hướng dẫn `LAB3_HuongDan.pdf` (tên file là LAB3 nhưng đây là bài LAB12).
 > Project Maven `LAB3_MaHoaKhoaCongKhai`, package `week_03`, Java 17.
 
