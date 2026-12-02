@@ -1,4 +1,5 @@
 # LAB11 — Mã hóa đối xứng hiện đại (nội dung theo file hướng dẫn LAB 2)
+https://youtu.be/ZkBEmoupZmo
 
 > Thư mục `LAB11` trong repo `AT-BMHTTT`. File hướng dẫn gốc tên là `LAB2_HuongDan.pdf`
 > (49 trang) nhưng đây chính là nội dung **Lab 11** của học phần An toàn và Bảo mật
