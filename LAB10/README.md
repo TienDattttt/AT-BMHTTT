@@ -1,5 +1,5 @@
 # LAB10 — LAB 1: Mã hóa đối xứng cổ điển
-https://youtu.be/pKXQfcHdOdA
+https://youtu.be/2L_ceylR4Ns
 Project Maven `LAB1_MaHoaCoDien` (package `week_01`, JDK 17), làm theo hướng dẫn
 thực hành LAB 1 — Mã hóa đối xứng cổ điển (file PDF hướng dẫn có tên `LAB1_HuongDan.pdf`).
 
