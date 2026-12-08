@@ -1,3 +1,4 @@
+https://youtu.be/euOL9qTOr90
 # LAB14 — Hàm băm, chứng chỉ số X.509 và BCrypt (MD5 – SHA-1/256/512 – Toàn vẹn tệp – X.509 SHA256withRSA – BCrypt – SQL Server)
 
 > Nội dung theo file hướng dẫn `LAB5_HuongDan.pdf` (tên file là LAB5 nhưng đây là bài LAB14).
