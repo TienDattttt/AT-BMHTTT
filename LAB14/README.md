@@ -75,15 +75,16 @@ JAR sau khi build nằm ở `target/LAB5_HamBam-1.0-SNAPSHOT.jar`
 
 ## Kết quả kiểm thử (VerifyLab)
 
-> Cập nhật sau khi chạy VerifyLab trong buổi thực hành — xem `Evidence/verify-results.txt`.
+Kết quả buổi thực hành 08/12/2026 (chạy trong video demo, xem `Evidence/verify-results.txt`):
+**PASS 43 / FAIL 0.**
 
-| Nhóm | Nội dung |
-|------|----------|
-| (a) MD5 / SHA | MD5("abc"), SHA-1/256/512("abc") đúng Bảng 5.1; MD5("") đúng giá trị chuẩn; hiệu ứng tuyết lở abc vs abd |
-| (b) Toàn vẹn tệp | hopdong.txt: Save Hash → Verify MATCH; sửa 10.000.000 → 90.000.000 → MISMATCH; sửa trả lại → MATCH |
-| (c) Chứng chỉ X.509 | Tự ký RSA 2048, SHA256withRSA, hạn 365 ngày, CN lab5.local, PEM đúng định dạng, vân tay SHA-256 64 ký tự HEX |
-| (d) BCrypt | Hash 60 ký tự `$2a$12$...`; cùng mật khẩu 2 lần băm khác nhau, cả hai đều verify đúng; sai mật khẩu → SAI; < 8 ký tự bị từ chối |
-| (e) SQL Server | Test Connection, ghi/đọc HashHistory, Register/Login PasswordUsers, ghi CertificateHistory |
+| Nhóm | Nội dung | Số kiểm thử |
+|------|----------|-------------|
+| (a) MD5 / SHA | MD5("abc"), SHA-1/256/512("abc") đúng Bảng 5.1; MD5("") đúng giá trị chuẩn; hiệu ứng tuyết lở abc vs abd | 12 |
+| (b) Toàn vẹn tệp | hopdong.txt: Save Hash → Verify MATCH; sửa 10.000.000 → 90.000.000 → MISMATCH; sửa trả lại → MATCH | 7 |
+| (c) Chứng chỉ X.509 | Tự ký RSA 2048, SHA256withRSA, hạn 365 ngày, CN lab5.local, PEM đúng định dạng, vân tay SHA-256 64 ký tự HEX | 12 |
+| (d) BCrypt | Hash 60 ký tự `$2a$12$...`; cùng mật khẩu 2 lần băm khác nhau, cả hai đều verify đúng; sai mật khẩu → SAI; < 8 ký tự bị từ chối | 7 |
+| (e) SQL Server | Test Connection, ghi/đọc HashHistory, Register/Login PasswordUsers, ghi CertificateHistory | 5 |
 
 ## Khác biệt so với PDF
 
@@ -94,6 +95,11 @@ JAR sau khi build nằm ở `target/LAB5_HamBam-1.0-SNAPSHOT.jar`
   chứng chỉ dùng `openssl` thay cho `certutil` (Windows).
 - Form Kết nối giữ mặc định cổng `14333` theo PDF; trên Linux có socat chuyển
   tiếp `14333 -> 1433` (xem mục Chuẩn bị SQL Server).
+- Form Lịch sử lần đầu mở chỉ hiện tiêu đề bảng do `JScrollPane` bị co lại khi
+  `pack()` với model rỗng: đã sửa trong buổi thực hành (thêm
+  `setPreferredScrollableViewportSize(640, 320)` và `weightx/weighty = 1.0`
+  cho scroll pane trong `frm_LichSu.java`), build lại và demo lại — bảng hiện
+  đủ 3 dòng.
 
 ## Bảo mật
 
